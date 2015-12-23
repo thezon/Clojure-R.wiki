@@ -1,8 +1,8 @@
 Welcome to the Clojure-R wiki!
 
-Introduction
-Thin client
-R DSL
-Webservice
-REPL-R
-CRAN
+* Introduction
+* Thin client
+* R DSL
+* Webservice
+* REPL-R
+* CRAN
