@@ -6,12 +6,6 @@ Welcome to the Clojure-R wiki!
 ##Clojure Targeting R 
 
 Clojure-R is a functional language (dialect of Lisp implemented in Clojure) targeting the R statistical language. We believe that this approach will bring a cultivated R environment into the mainstream. With a vast number of iron clad statistical libraries coupled with an elegant language and endowed with a portable environment, Clojure-R may become a leading Statistical development tool.
-
-## License
-Copyright © 2015 
-
-Clojure-R is available under the GPLv3 license, see LICENSE.txt for the full text of the license. R uses many different licenses so check the file sources to see which license applies.
-
 This project is dedicated to combining the power of the open source R and Clojure communities.
 
 
@@ -38,3 +32,9 @@ This project is dedicated to combining the power of the open source R and Clojur
 
   This project will target both the java enviroment using <a href="https://github.com/bedatadriven/renjin">renjin</a> jar and CRAN enviroment using <a href="https://www.rforge.net/rJava/index.html">rJava</a> library. This will allow users of the R enviroment to develop in clojure without change of the current IDE. For java project simply including renjin jar and clojur-R jar will allow the the usage of clojure-R on the JVM. 
   
+
+## License
+Copyright © 2015 
+
+Clojure-R is available under the GPLv3 license, see LICENSE.txt for the full text of the license. R uses many different licenses so check the file sources to see which license applies.
+
