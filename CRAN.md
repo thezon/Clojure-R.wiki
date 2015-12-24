@@ -6,9 +6,9 @@ Function has default parameters: port<-3131 server<-"localhost" param<-"cljin" w
 
 # Setup Clojure web service
 1) Download and compile jar<br>
-2) set configuration file "clojure-R-config.properties" 
+2) Set configuration file "clojure-R-config.properties" to:<br> 
 {:instance :serv}<br>
-3) set configuration file "service-config.properties"
+3) set configuration file "service-config.properties" to: <br>
 {:server "localhost"
 :port 3131
 :param-name "cljin"}<br>
