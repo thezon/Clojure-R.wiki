@@ -5,7 +5,7 @@ Function has default parameters: port<-3131 server<-"localhost" param<-"cljin" w
 3) To begin session type "clojure()" on the CRAN command line
 
 # Setup Clojure web service
-1) Download and compile jar
+1) Download and compile jar<br>
 2) set configuration file "clojure-R-config.properties" 
 {:instance :serv}<br>
 3) set configuration file "service-config.properties"
